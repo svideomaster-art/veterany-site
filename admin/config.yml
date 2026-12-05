@@ -1,0 +1,24 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site_data"
+    label: "Управление контентом"
+    files:
+      - label: "Лента новостей"
+        name: "news_list"
+        file: "data/news.json"
+        fields:
+          - label: "Список новостей"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.date}} — {{fields.title}}"
+            fields:
+              - {label: "Заголовок", name: "title", widget: "string"}
+              - {label: "Дата публикации", name: "date", widget: "date", format: "DD.MM.YYYY"}
+              - {label: "Фотография", name: "thumbnail", widget: "image", required: false}
+              - {label: "Текст новости", name: "body", widget: "text"}

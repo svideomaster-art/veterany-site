@@ -24,11 +24,72 @@
     </section>
     <section class="intro section reveal" id="about"><div class="section-number">01 <span>/ О нас</span></div><div class="intro-copy"><p class="eyebrow">Открыты для своих</p><h2>Опыт, который<br><em>связывает поколения</em></h2></div><div class="intro-text"><p>Ассоциация ветеранов боевых действий и ветеранов Вооружённых сил Республики Казахстан по Костанайской области объединяет людей, для которых товарищество и взаимная помощь остаются делом жизни.</p><p>Мы поддерживаем ветеранов и их семьи, защищаем их интересы и сохраняем память о тех, кто прошёл через боевые действия.</p></div><div class="intro-smoke" aria-hidden="true"></div></section>
     <section class="gallery-section section" id="gallery"><div class="section-heading reveal"><div><div class="section-number">02 <span>/ Галерея</span></div><p class="eyebrow">Лица и моменты</p><h2>Живая история<br><em>встреч и памяти</em></h2></div><p class="section-note">События объединения в фотографиях. Выберите период или откройте снимок крупно.</p></div><div class="gallery-toolbar reveal"><div class="filter-tabs" role="group" aria-label="Фильтр фотографий"><button class="filter-button active" data-filter="all" aria-pressed="true">Все фотографии</button><button class="filter-button" data-filter="first" aria-pressed="false">Январь — июнь 2025</button><button class="filter-button" data-filter="second" aria-pressed="false">Июль — декабрь 2025</button></div><span class="gallery-count" id="gallery-count" aria-live="polite"></span></div><div class="gallery-grid" id="gallery-grid" aria-live="polite"></div><div class="gallery-more-wrap"><button class="button button-outline" id="load-more" hidden>Показать ещё <span aria-hidden="true">↓</span></button></div></section>
+<section class="work-section section" id="news">
+  <div class="section-heading reveal">
+    <div>
+      <div class="section-number">02.1 <span>/ Новости</span></div>
+      <p class="eyebrow">События и объявления</p>
+      <h2>Актуальные <em>новости</em></h2>
+    </div>
+    <p class="section-note">Последние события объединения, встречи и важные объявления для ветеранов.</p>
+  </div>
+  <div class="work-grid" id="news-container">Загрузка новостей...</div>
+</section>
     <section class="work-section section" id="work"><div class="section-heading reveal"><div><div class="section-number">03 <span>/ Чем живём</span></div><p class="eyebrow">Быть рядом</p><h2>Дела важнее<br><em>громких слов</em></h2></div><p class="section-note">Поддержка ветеранов и их семей, память о событиях и участие в жизни области.</p></div><div class="work-grid"><article class="work-card reveal"><span class="card-index">I</span><h3>Поддержка ветеранов</h3><p>Помощь, общение и участие в решении вопросов ветеранов и людей с инвалидностью.</p></article><article class="work-card reveal"><span class="card-index">II</span><h3>Памятные встречи</h3><p>Участие в торжественных датах и сохранение памяти о боевых товарищах.</p></article><article class="work-card reveal"><span class="card-index">III</span><h3>Связь поколений</h3><p>Встречи со школьниками и молодёжью, военно-патриотическое воспитание.</p></article><article class="work-card reveal"><span class="card-index">IV</span><h3>Ветеранское братство</h3><p>Собрания, совместные мероприятия и сотрудничество ветеранских организаций.</p></article></div><div class="work-smoke" aria-hidden="true"></div></section>
     <section class="contact-section section" id="contacts"><div class="contact-glow" aria-hidden="true"></div><div class="contact-main reveal"><div class="section-number">04 <span>/ Контакты</span></div><p class="eyebrow">Костанайская область</p><h2>Контакты для пожертвования ветеранам и благотворительности:</h2><p>Ассоциация ветеранов боевых действий и ветеранов Вооружённых сил Республики Казахстан по Костанайской области.</p></div><div class="contact-address reveal"><span class="detail-label">Юридическое наименование</span><p class="registered-name">Общественное объединение инвалидов «Ветеранов и инвалидов боевых действий на территории других государств» по Костанайской области</p><p>Председатель Скрипов Юрий Анатольевич</p><p><a class="contact-phone" href="tel:+77072515025">+7 707 25 150 25</a></p></div></section>
   </main>
-  <footer class="site-footer"><a class="footer-brand" href="#top"><img src="assets/logo.webp" alt=""><span>Ассоциация ветеранов<br><small>Костанайская область</small></span></a><p>Автор дизайна эмблемы — Юрий Анатольевич Скрипов.</p><a class="back-top" href="#top">Наверх ↑</a></footer>
+  <footer class="site-footer"><a class="footer-brand" href="#top"><img src="assets/logo.webp" alt=""><span>Ассоциация ветеранов<br><small>Костанайская область</small></span></a><p>Автор дизайна эмблемы — Скрипов Юрий Анатольевич.</p><a class="back-top" href="#top">Наверх ↑</a></footer>
   <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии"><button class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">×</button><button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Предыдущая фотография">‹</button><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Следующая фотография">›</button></dialog>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+</script>
+<script>
+  fetch('/data/news.json')
+    .then(response => response.json())
+    .then(data => {
+      const container = document.getElementById('news-container');
+      if (!container) return;
+      container.innerHTML = '';
+
+      if (!data.items || data.items.length === 0) {
+        container.innerHTML = '<p>Новостей пока нет.</p>';
+        return;
+      }
+
+      data.items.forEach(news => {
+        const item = document.createElement('article');
+        item.className = 'work-card';
+
+        let imgHtml = '';
+        if (news.thumbnail) {
+          imgHtml = `<img src="${news.thumbnail}" alt="${news.title}" style="width: 100%; height: auto; border-radius: 6px; margin: 12px 0;">`;
+        }
+
+        item.innerHTML = `
+          <span class="card-index">${news.date}</span>
+          <h3>${news.title}</h3>
+          ${imgHtml}
+          <p style="white-space: pre-line;">${news.body}</p>
+        `;
+        container.appendChild(item);
+      });
+    })
+    .catch(() => {
+      const container = document.getElementById('news-container');
+      if (container) {
+        container.innerHTML = '<p>Не удалось загрузить новости.</p>';
+      }
+    });
+</script>
 </body>
 </html>
 
